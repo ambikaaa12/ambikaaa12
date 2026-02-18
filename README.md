@@ -1,5 +1,5 @@
 # 💫 About Me:
-• Building industry-relevant projects focused on real-world solutions<br>• Open-source contributions and technical communities<br>• Writing optimized and production-ready code<br>• Modern JavaScript ecosystem and frontend technologies<br>• Backend development, APIs, and database management<br>• My learning journey as a BCA student in tech<br>• Building beginner to intermediate level projects<br>• I strongly believe consistent learning and disciplined practice create long-term success in technology<br>• I enjoy transforming creative ideas into functional technical projects
+• Building industry-relevant projects focused on real-world solutions<br>• Open-source contributions and technical communities<br>• My learning journey as a BCA student in tech<br>• Building beginner to intermediate level projects<br>• I strongly believe consistent learning and disciplined practice create long-term success in technology
 
 
 ## 🌐 Socials:
