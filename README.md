@@ -1,5 +1,5 @@
 # 💫 About Me:
-• Developing scalable full-stack web applications<br>• Strengthening data structures and algorithmic problem solving<br>• Building industry-relevant projects focused on real-world solutions<br>• Enhancing code quality, performance, and best development practices<br>• Full-stack development projects<br>• Open-source contributions and technical communities<br>• Innovative student or startup-oriented technology projects<br>• Projects involving modern web technologies<br>• Advanced system design and project architecture<br>• Writing optimized and production-ready code<br>• Industry exposure through internships and mentorship<br>• Improving technical interview and problem-solving strategies<br>Modern JavaScript ecosystem and frontend technologies<br>• Backend development, APIs, and database management<br>• Data Structures and Algorithms for technical interviews<br>• Software engineering principles and clean coding standards<br>• Web development fundamentals<br>• My learning journey as a BCA student in tech<br>• Building beginner to intermediate level projects<br>• Strategies for improving programming consistency<br>• I strongly believe consistent learning and disciplined practice create long-term success in technology<br>• I enjoy transforming creative ideas into functional technical projects
+• Strengthening data structures and algorithmic problem solving<br>• Building industry-relevant projects focused on real-world solutions<br>• • Open-source contributions and technical communities<br>• Innovative student or startup-orbr>iented technology projects<br>• Projects involving modern web technologies<br><br>• Writing optimized and production-ready code<br>• Industry exposure through internships and mentorship<br>Modern JavaScript ecosystem and frontend technologies<br>• Backend development, APIs, and database management<br>• Web development fundamentals<br>• My learning journey as a BCA student in tech<br>• Building beginner to intermediate level projects<br>• I strongly believe consistent learning and disciplined practice create long-term success in technology<br>• I enjoy transforming creative ideas into functional technical projects
 
 
 ## 🌐 Socials:
@@ -21,7 +21,7 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=ambikaaa12&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->## Hi there 👋
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 <!--
 **ambikaaa12/ambikaaa12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
